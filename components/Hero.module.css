@@ -1,0 +1,127 @@
+.section {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-block-end: clamp(var(--space-16), 10vh, var(--space-32));
+  /* Offset the fixed navbar at the top */
+  padding-block-start: calc(var(--nav-height) + var(--space-12));
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+}
+
+/* ── Eyebrow ────────────────────────────────────────────────────────────── */
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-block-end: clamp(var(--space-10), 4vh, var(--space-16));
+}
+
+.eyebrowLine {
+  display: block;
+  width: 32px;
+  height: 1px;
+  background-color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.eyebrowText {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+/* ── Headline ───────────────────────────────────────────────────────────── */
+
+.headline {
+  font-family: var(--font-display);
+  font-size: var(--text-hero);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--color-text);
+  margin-block-end: clamp(var(--space-8), 3vh, var(--space-12));
+  /* Optical alignment: pull back the first letterform's whitespace */
+  margin-inline-start: -0.04em;
+}
+
+.headlineItalic {
+  font-style: italic;
+  color: var(--color-accent);
+}
+
+/* ── Descriptor ─────────────────────────────────────────────────────────── */
+
+.descriptor {
+  font-family: var(--font-body);
+  font-size: clamp(var(--text-base), 0.9rem + 0.6vw, var(--text-lg));
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-secondary);
+  max-width: 52ch;
+  margin-block-end: clamp(var(--space-10), 4vh, var(--space-16));
+}
+
+/* ── Actions ────────────────────────────────────────────────────────────── */
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+/* ── Scroll Hint ────────────────────────────────────────────────────────── */
+
+.scrollHint {
+  position: absolute;
+  inset-block-end: clamp(var(--space-8), 4vh, var(--space-12));
+  inset-inline-start: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.scrollLine {
+  display: block;
+  width: 1px;
+  height: 48px;
+  background: linear-gradient(
+    to bottom,
+    var(--color-border-strong),
+    transparent
+  );
+  animation: scrollDrop 2s var(--ease-out-quart) infinite;
+}
+
+@keyframes scrollDrop {
+  0%   { opacity: 0; transform: scaleY(0); transform-origin: top; }
+  30%  { opacity: 1; }
+  100% { opacity: 0; transform: scaleY(1); transform-origin: top; }
+}
+
+/* ── Responsive ─────────────────────────────────────────────────────────── */
+
+@media (max-width: 480px) {
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .scrollHint {
+    display: none;
+  }
+}

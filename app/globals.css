@@ -1,0 +1,234 @@
+/* ─── Design Tokens ─────────────────────────────────────────────────────── */
+
+:root {
+
+  /* ── Fonts ────────────────────────────────────────────────────────────── */
+  --font-display: var(--font-dm-serif-display), "DM Serif Display", Georgia, serif;
+  --font-sans:    var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-mono:    var(--font-jetbrains-mono), "JetBrains Mono", "Fira Code", monospace;
+
+  /* ── Backgrounds & Surfaces ───────────────────────────────────────────── */
+  --color-bg-base:       #FAFAF8;
+  --color-bg-surface:    #FFFFFF;
+  --color-bg-subtle:     #F4F2ED;
+  --color-bg-dark:       #0D0B18;
+  --color-bg-dark-mid:   #1A1730;
+  --color-bg-dark-card:  #241F38;
+
+  /* ── Text ─────────────────────────────────────────────────────────────── */
+  --color-text-primary:     #0D0B18;
+  --color-text-secondary:   #6B6774;
+  --color-text-tertiary:    #A39EAD;
+  --color-text-inverse:     #FFFFFF;
+  --color-text-inverse-dim: #BDB8CC;
+
+  /* ── Accent ───────────────────────────────────────────────────────────── */
+  --color-accent:       #7C5CFC;
+  --color-accent-hover: #6544EA;
+  --color-accent-light: #EEE9FF;
+  --color-accent-dark:  #A68DFF;
+
+  /* ── Semantic ─────────────────────────────────────────────────────────── */
+  --color-success: #1DB87A;
+  --color-warning: #F5A623;
+  --color-error:   #E5484D;
+
+  /* ── Borders ──────────────────────────────────────────────────────────── */
+  --color-border-subtle:  #EDEAE3;
+  --color-border-default: #D9D5CC;
+  --color-border-dark:    #2E2945;
+  --color-border-accent:  #7C5CFC;
+
+  /* ── Type Scale ───────────────────────────────────────────────────────── */
+  --text-xs:      0.75rem;
+  --text-sm:      0.875rem;
+  --text-base:    1rem;
+  --text-lg:      1.125rem;
+  --text-xl:      1.25rem;
+  --text-2xl:     clamp(1.375rem, 1.1rem + 1.4vw,  1.625rem);
+  --text-3xl:     clamp(1.75rem,  1.3rem + 2.3vw,  2.25rem);
+  --text-4xl:     clamp(2.25rem,  1.6rem + 3.3vw,  3rem);
+  --text-5xl:     clamp(3rem,     2.2rem + 4vw,    4rem);
+  --text-6xl:     clamp(3.75rem,  2.5rem + 6.3vw,  5.5rem);
+  --text-display: clamp(4.5rem,   3rem + 7.5vw,    7.5rem);
+
+  /* ── Font Weights ─────────────────────────────────────────────────────── */
+  --weight-regular:  400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+
+  /* ── Line Heights ─────────────────────────────────────────────────────── */
+  --leading-none:    1;
+  --leading-tight:   1.15;
+  --leading-snug:    1.3;
+  --leading-normal:  1.6;
+  --leading-relaxed: 1.75;
+
+  /* ── Letter Spacing ───────────────────────────────────────────────────── */
+  --tracking-tight:   -0.03em;
+  --tracking-snug:    -0.015em;
+  --tracking-normal:   0em;
+  --tracking-wide:     0.04em;
+  --tracking-wider:    0.08em;
+  --tracking-widest:   0.14em;
+
+  /* ── Spacing — 4pt scale ──────────────────────────────────────────────── */
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-30: 120px;
+  --space-32: 128px;
+  --space-40: 160px;
+
+  /* ── Border Radius ────────────────────────────────────────────────────── */
+  --radius-xs:   2px;
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-xl:   16px;
+  --radius-2xl:  24px;
+  --radius-3xl:  32px;
+  --radius-pill: 9999px;
+
+  /* ── Shadows ──────────────────────────────────────────────────────────── */
+  --shadow-xs:    0 1px 2px  rgba(13, 11, 24, 0.05);
+  --shadow-sm:    0 2px 8px  rgba(13, 11, 24, 0.07);
+  --shadow-md:    0 4px 20px rgba(13, 11, 24, 0.09);
+  --shadow-lg:    0 8px 40px rgba(13, 11, 24, 0.11);
+  --shadow-xl:    0 16px 64px rgba(13, 11, 24, 0.14);
+  --shadow-float: 0 24px 80px rgba(13, 11, 24, 0.18);
+  --shadow-glow:  0 0 40px  rgba(124, 92, 252, 0.20);
+  --shadow-inset: inset 0 1px 2px rgba(13, 11, 24, 0.06);
+
+  /* ── Z-index ──────────────────────────────────────────────────────────── */
+  --z-below:    -1;
+  --z-base:      0;
+  --z-raised:   10;
+  --z-dropdown: 100;
+  --z-sticky:   200;
+  --z-overlay:  300;
+  --z-modal:    400;
+  --z-toast:    500;
+  --z-tooltip:  600;
+
+  /* ── Transitions ──────────────────────────────────────────────────────── */
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out:    cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast:  120ms;
+  --duration-base:  200ms;
+  --duration-slow:  350ms;
+
+  /* ── Layout ───────────────────────────────────────────────────────────── */
+  --nav-height:     64px;
+  --container-max:  1200px;
+  --container-wide: 1440px;
+  --container-text: 72ch;
+
+  /* ── Compatibility aliases (for components using prior token names) ────── */
+  --font-body:           var(--font-sans);
+  --color-bg:            var(--color-bg-base);
+  --color-text:          var(--color-text-primary);
+  --color-border:        var(--color-border-subtle);
+  --color-border-strong: var(--color-border-default);
+  --text-hero:           var(--text-display);
+}
+
+/* ─── Reset ─────────────────────────────────────────────────────────────── */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-normal);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-base);
+}
+
+/* ─── Typography Defaults ────────────────────────────────────────────────── */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--color-text-primary);
+}
+
+p {
+  line-height: var(--leading-normal);
+  max-width: var(--container-text);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img, svg, video {
+  display: block;
+  max-width: 100%;
+}
+
+code, kbd, samp, pre {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+}
+
+/* ─── Utilities ──────────────────────────────────────────────────────────── */
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: clamp(var(--space-6), 5vw, var(--space-16));
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ─── Focus ──────────────────────────────────────────────────────────────── */
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
+}

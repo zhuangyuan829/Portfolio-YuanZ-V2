@@ -1,0 +1,111 @@
+/* ── Browser ───────────────────────────────────────────────────────────── */
+
+.browser {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-subtle);
+  box-shadow: var(--shadow-xl);
+}
+
+.browserBar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  height: 40px;
+  padding-inline: var(--space-4);
+  background: var(--color-bg-subtle);
+  border-bottom: 1px solid var(--color-border-subtle);
+  flex-shrink: 0;
+}
+
+.dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.red    { background: #FF5F57; }
+.yellow { background: #FEBC2E; }
+.green  { background: #28C840; }
+
+.urlBar {
+  flex: 1;
+  height: 22px;
+  background: var(--color-bg-base);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+  max-width: 360px;
+}
+
+.browserViewport {
+  position: relative;
+  overflow: hidden;
+  min-height: 200px;
+}
+
+/* ── Mobile ────────────────────────────────────────────────────────────── */
+
+.mobile {
+  width: 240px;
+  border-radius: 36px;
+  overflow: hidden;
+  background: var(--color-bg-surface);
+  border: 2px solid var(--color-border-default);
+  box-shadow: var(--shadow-xl);
+  display: flex;
+  flex-direction: column;
+}
+
+.mobileTop {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  background: var(--color-bg-base);
+  flex-shrink: 0;
+}
+
+.mobilePill {
+  width: 90px;
+  height: 28px;
+  background: var(--color-text-primary);
+  border-radius: var(--radius-pill);
+}
+
+.mobileViewport {
+  position: relative;
+  overflow: hidden;
+  flex: 1;
+  min-height: 320px;
+}
+
+.mobileBottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  background: var(--color-bg-base);
+  flex-shrink: 0;
+}
+
+.homeBar {
+  width: 100px;
+  height: 4px;
+  background: var(--color-text-primary);
+  border-radius: var(--radius-pill);
+  opacity: 0.3;
+}
+
+/* ── Shared ────────────────────────────────────────────────────────────── */
+
+.viewportImage {
+  object-fit: cover;
+}

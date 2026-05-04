@@ -1,0 +1,98 @@
+.base {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-sans);
+  font-weight: var(--weight-medium);
+  white-space: nowrap;
+  cursor: pointer;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  transition:
+    background-color var(--duration-fast) var(--ease-out-quart),
+    border-color     var(--duration-fast) var(--ease-out-quart),
+    color            var(--duration-fast) var(--ease-out-quart),
+    transform        var(--duration-fast) var(--ease-out-quart);
+  user-select: none;
+}
+
+.base:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.base:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* ── Sizes ─────────────────────────────────────────────────────────────── */
+
+.sm {
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  padding-inline: var(--space-4);
+  height: 32px;
+}
+
+.md {
+  font-size: var(--text-sm);
+  letter-spacing: var(--tracking-wide);
+  padding-inline: var(--space-6);
+  height: 44px;
+}
+
+.lg {
+  font-size: var(--text-base);
+  letter-spacing: var(--tracking-normal);
+  padding-inline: var(--space-8);
+  height: 52px;
+}
+
+/* ── Variants ──────────────────────────────────────────────────────────── */
+
+.primary {
+  background: var(--color-accent);
+  color: #ffffff;
+  border: 1px solid var(--color-accent);
+}
+
+.primary:hover:not(:disabled) {
+  background: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+}
+
+.secondary {
+  background: var(--color-bg-surface);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border-default);
+}
+
+.secondary:hover:not(:disabled) {
+  background: var(--color-bg-subtle);
+  border-color: var(--color-text-tertiary);
+}
+
+.ghost {
+  background: transparent;
+  color: var(--color-text-secondary);
+  border: 1px solid transparent;
+}
+
+.ghost:hover:not(:disabled) {
+  background: var(--color-bg-subtle);
+  color: var(--color-text-primary);
+}
+
+.dark {
+  background: var(--color-bg-dark);
+  color: var(--color-text-inverse);
+  border: 1px solid var(--color-bg-dark);
+}
+
+.dark:hover:not(:disabled) {
+  background: var(--color-bg-dark-mid);
+  border-color: var(--color-bg-dark-mid);
+}

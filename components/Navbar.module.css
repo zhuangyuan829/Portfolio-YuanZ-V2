@@ -1,0 +1,78 @@
+.header {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline: 0;
+  z-index: 100;
+  height: var(--nav-height);
+  transition: background-color var(--duration-base) var(--ease-out-quart),
+              border-color     var(--duration-base) var(--ease-out-quart);
+  background-color: transparent;
+  border-block-end: 1px solid transparent;
+}
+
+.scrolled {
+  background-color: color-mix(in oklch, var(--color-bg) 92%, transparent);
+  border-block-end-color: var(--color-border);
+  backdrop-filter: blur(12px);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.wordmark {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-normal);
+  color: var(--color-text);
+  transition: color var(--duration-fast) var(--ease-out-quart);
+}
+
+.wordmark:hover {
+  color: var(--color-accent);
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  list-style: none;
+}
+
+.link {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-regular);
+  color: var(--color-text-secondary);
+  letter-spacing: var(--tracking-normal);
+  transition: color var(--duration-fast) var(--ease-out-quart);
+  position: relative;
+}
+
+.link::after {
+  content: "";
+  position: absolute;
+  inset-block-end: -2px;
+  inset-inline-start: 0;
+  width: 0;
+  height: 1px;
+  background-color: var(--color-accent);
+  transition: width var(--duration-base) var(--ease-out-quart);
+}
+
+.link:hover {
+  color: var(--color-text);
+}
+
+.link:hover::after {
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  .links {
+    gap: var(--space-6);
+  }
+}

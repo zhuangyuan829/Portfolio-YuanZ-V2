@@ -1,0 +1,55 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-sans);
+  font-weight: var(--weight-medium);
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+  letter-spacing: var(--tracking-wide);
+}
+
+/* ── Sizes ─────────────────────────────────────────────────────────────── */
+
+.sm {
+  font-size: var(--text-xs);
+  padding: 3px var(--space-3);
+  height: 22px;
+}
+
+.md {
+  font-size: var(--text-sm);
+  padding: var(--space-1) var(--space-4);
+  height: 28px;
+}
+
+/* ── Variants ──────────────────────────────────────────────────────────── */
+
+.default {
+  background: var(--color-bg-subtle);
+  color: var(--color-text-secondary);
+}
+
+.accent {
+  background: var(--color-accent-light);
+  color: var(--color-accent-hover);
+}
+
+.success {
+  background: #E8F8F1;
+  color: #0E8A55;
+}
+
+.warning {
+  background: #FEF3E0;
+  color: #B87200;
+}
+
+.error {
+  background: #FDECEC;
+  color: #B93C3F;
+}
+
+.dark {
+  background: var(--color-bg-dark-card);
+  color: var(--color-text-inverse-dim);
+}

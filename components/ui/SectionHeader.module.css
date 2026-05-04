@@ -1,0 +1,59 @@
+.root {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Alignment ─────────────────────────────────────────────────────────── */
+
+.center {
+  align-items: center;
+  text-align: center;
+}
+
+.center .descriptor {
+  margin-inline: auto;
+}
+
+/* ── Eyebrow ───────────────────────────────────────────────────────────── */
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-3);
+}
+
+/* ── Headline ──────────────────────────────────────────────────────────── */
+
+.headline {
+  font-family: var(--font-display);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--color-text-primary);
+}
+
+/* ── Descriptor ────────────────────────────────────────────────────────── */
+
+.descriptor {
+  font-family: var(--font-sans);
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+  max-width: 58ch;
+}
+
+/* ── Sizes ─────────────────────────────────────────────────────────────── */
+
+.sm .eyebrow    { font-size: var(--text-xs); }
+.sm .headline   { font-size: var(--text-3xl); margin-bottom: var(--space-3); }
+.sm .descriptor { font-size: var(--text-sm); margin-top: var(--space-3); }
+
+.md .eyebrow    { font-size: var(--text-xs); }
+.md .headline   { font-size: var(--text-4xl); margin-bottom: var(--space-4); }
+.md .descriptor { font-size: var(--text-base); margin-top: var(--space-4); }
+
+.lg .eyebrow    { font-size: var(--text-sm); }
+.lg .headline   { font-size: var(--text-5xl); margin-bottom: var(--space-6); }
+.lg .descriptor { font-size: var(--text-lg); margin-top: var(--space-5); }
